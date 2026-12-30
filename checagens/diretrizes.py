@@ -21,7 +21,7 @@ from pathlib import Path
 FUSO = dt.timezone(dt.timedelta(hours=-3))
 LINK_OFICIAL = os.environ.get(
     "LINK_OFICIAL",
-    "https://raw.githubusercontent.com/apps-teste-carlos/regras-central/main/diretrizes/AGENTS.md",
+    "https://raw.githubusercontent.com/novapromotora-apps/regras-central/main/diretrizes/AGENTS.md",
 )
 
 falhou = False
