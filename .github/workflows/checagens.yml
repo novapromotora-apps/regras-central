@@ -27,7 +27,7 @@ jobs:
       - name: Baixar as regras de senha
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
-          repository: apps-teste-carlos/regras-central
+          repository: novapromotora-apps/regras-central
           ref: main
           path: central
           persist-credentials: false
@@ -91,7 +91,7 @@ jobs:
       - name: Baixar as versões oficiais
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
-          repository: apps-teste-carlos/regras-central
+          repository: novapromotora-apps/regras-central
           ref: main
           path: central
           persist-credentials: false
